@@ -1,4 +1,4 @@
-baseURL = ''https://enki.github.io/''
+baseURL = 'https://enki.github.io/'
 title = 'My Hugo Blog'
 theme = "PaperMod"
 locale = 'en-US'
