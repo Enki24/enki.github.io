@@ -1,0 +1,6 @@
+baseURL = 'https://example.org/'
+title = 'My Hugo Blog'
+theme = "PaperMod"
+locale = 'en-US'
+defaultContentLanguage = 'en'
+hasCJKLanguage = true
